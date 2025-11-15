@@ -1,0 +1,207 @@
+@import "tailwindcss";
+
+/* Tailwind v4 Theme Configuration */
+@theme {
+  --color-primary: rgb(0, 98, 255);
+  --color-danger: rgb(201, 9, 9);
+  --color-success: rgb(0, 195, 0);
+  --color-purple: rgb(47, 0, 255);
+
+  --spacing-4_5: 1.125rem;
+}
+
+/* Global Styles */
+@layer base {
+  :root {
+    font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  a {
+    text-decoration: none;
+    color: black;
+  }
+}
+
+/* Utility Classes */
+@layer utilities {
+  .text-red {
+    color: red;
+  }
+
+  .text-purple {
+    color: rgb(47, 0, 255);
+  }
+
+  .text-green {
+    color: rgb(0, 195, 0);
+  }
+
+  /* Status color classes */
+  .red {
+    color: red;
+  }
+
+  .green {
+    color: rgb(0, 195, 0);
+  }
+
+  .blue {
+    color: rgb(0, 98, 255);
+  }
+
+  .purple {
+    color: rgb(147, 51, 234);
+  }
+
+  .heading {
+    letter-spacing: 3px;
+    font-weight: 300;
+    text-transform: uppercase;
+  }
+
+  .heading-sm {
+    letter-spacing: 2px;
+    font-weight: 300;
+    text-transform: uppercase;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Table styles matching original SCSS design */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 8px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.table th {
+  font-weight: bold;
+  color: rgba(0, 0, 0, 0.62);
+  font-size: 1.1rem;
+  font-weight: 400;
+  padding: 1rem;
+}
+
+.table td {
+  padding: 1rem;
+}
+
+.table tbody tr {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  background-color: white;
+  margin-bottom: 0.5rem;
+}
+
+.table img {
+  width: 64px;
+  height: 64px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Manage Link Button */
+.manage-link {
+  display: inline-block;
+  padding: 0.5rem 1.25rem;
+  background-color: rgba(109, 113, 255, 0.8);
+  color: white !important;
+  border-radius: 6px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.manage-link:hover {
+  background-color: rgba(109, 113, 255, 1);
+  transform: translateY(-1px);
+}
+
+/* Table Pagination */
+.table_pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.table_pagination button {
+  padding: 0.75rem 1.5rem;
+  background-color: rgb(0, 98, 255);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.table_pagination button:hover {
+  opacity: 0.9;
+}
+
+.table_pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.table_pagination span {
+  font-size: 1rem;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+/* Hamburger Menu */
+#hamburger {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  width: 3rem;
+  height: 3rem;
+  background-color: rgb(0, 98, 255);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 50;
+}
+
+#close_sidebar {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 1rem;
+  background-color: rgb(220, 38, 38);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#close_sidebar:hover {
+  opacity: 0.9;
+}
+

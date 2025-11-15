@@ -1,0 +1,26 @@
+{
+  "orderItems": [
+    {
+      "name": "Puma Shoes",
+      "photo": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8c2hvZXN8ZW58MHx8MHx8&w=1000&q=804",
+      "_id": "asdsaasdas",
+      "quantity": 4,
+      "price": 2000
+    }
+  ],
+  "order": {
+    "name": "Abhishek Singh",
+    "address": "77 Black Street",
+    "city": "Neyword",
+    "state": "Nevada",
+    "country": "India",
+    "pinCode": 2434341,
+    "status": "Processing",
+    "subtotal": 4000,
+    "discount": 1200,
+    "shippingCharges": 0,
+    "tax": 200,
+    "_id": "asdnasjdhbn"
+  }
+}
+

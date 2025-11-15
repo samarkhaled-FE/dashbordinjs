@@ -1,0 +1,67 @@
+/* Media Queries for Responsive Design */
+
+/* Large screens and below (1200px) */
+@media screen and (max-width: 1200px) {
+  .adminContainer {
+    @apply overflow-auto;
+  }
+
+  .widgetContainer,
+  .graphContainer,
+  .transactionContainer {
+    @apply justify-center flex-wrap;
+  }
+
+  .graphContainer {
+    @apply p-8;
+  }
+
+  .transactionContainer {
+    @apply p-8;
+    height: auto;
+  }
+
+  .productManagement {
+    @apply p-8;
+  }
+}
+
+/* Tablet and below (1100px) */
+@media screen and (max-width: 1100px) {
+  .adminContainer {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Mobile devices (600px and below) */
+@media screen and (max-width: 600px) {
+  .productManagement {
+    @apply flex-col items-center p-0;
+  }
+
+  .productManagement section {
+    @apply max-w-md;
+  }
+
+  .chartContainer {
+    @apply p-0;
+  }
+
+  .chartContainer > h1 {
+    @apply m-0 text-center;
+  }
+
+  .chartContainer > section {
+    @apply my-32 mx-auto;
+  }
+
+  .dashboardAppContainer > section .couponForm,
+  .dashboardAppContainer > section .stopwatch {
+    @apply flex flex-col;
+  }
+
+  .dashboardAppContainer > section .stopwatch {
+    @apply items-center;
+  }
+}
+
